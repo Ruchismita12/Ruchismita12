@@ -101,9 +101,28 @@
 
 ---
 
+
 ### 🚀 Featured Projects
 
-**1. NextHirePrep — AI-Powered Interview Preparation Platform**
+**1. Twiggy Genie — AI-Powered Food Ordering Agent**
+
+- Building an AI-powered food ordering assistant using the Model Context Protocol (MCP).
+- Exploring intelligent tool orchestration for restaurant discovery and food ordering workflows.
+- Integrating backend services, structured data, and LLM-powered interactions.
+- Focusing on secure user context, dietary preferences, allergen guardrails, and reliable tool execution.
+
+**Tech Stack:** Python, FastAPI, PostgreSQL, MCP, LangGraph, Gemini API
+
+**2. RoamByDay — Agentic AI Travel Planner**
+
+- Developing an AI-powered travel planning application using agent-based workflows.
+- Exploring LangGraph for orchestrating multi-step planning and decision-making.
+- Designing MCP-based integrations to connect AI agents with external tools and services.
+- Focusing on personalized itineraries and intelligent travel recommendations.
+
+**Tech Stack:** Python, LangGraph, MCP, LLMs, Backend APIs
+
+**3. NextHirePrep — AI-Powered Interview Preparation Platform**
 
 - Developed an AI-powered interview preparation application.
 - Integrated Gemini AI to generate role-specific interview questions and feedback.
@@ -112,7 +131,7 @@
 
 **Tech Stack:** React.js, Gemini API, Clerk, JavaScript
 
-**2. CostEstimator — Full Stack Web Application**
+**4. CostEstimator — Full Stack Web Application**
 
 - Developed interactive frontend interfaces for a cost estimation platform.
 - Integrated frontend components with backend REST APIs.
@@ -120,14 +139,6 @@
 - Contributed to debugging, API integration, and application testing.
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB
-
-**3. AI & MCP-Based Applications**
-
-- Exploring AI agents and tool integration using the Model Context Protocol.
-- Working on applications that combine LLMs, backend services, and external tools.
-- Exploring workflow orchestration and context management with LangGraph.
-
-**Tech Stack:** Python, FastAPI, MCP, LangGraph, Gemini API
 
 ---
 
