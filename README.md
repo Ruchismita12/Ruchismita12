@@ -147,7 +147,7 @@
 - 🥇 Winner — BNP Paribas Innoversite Hackathon.
 - ☁️ Google Cloud Digital Leader Certification.
 - 📚 NPTEL — Google Cloud Computing Foundation, IIT Kharagpur.
-- 💻 357+ Data Structures and Algorithms problems solved.
+- 💻 400+ Data Structures and Algorithms problems solved.
 
 ---
 
