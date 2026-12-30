@@ -29,7 +29,7 @@
 - 🤖 Exploring Agentic AI, Model Context Protocol (MCP), LLM integrations, and AI-powered applications.
 - 🚀 Interested in Software Engineering, SDET, Backend Development, and Forward Deployed Engineering.
 - 🏆 Winner of the **BNP Paribas Innoversite Hackathon**.
-- 💡 Solved 357+ DSA problems across LeetCode, GeeksforGeeks, and Coding Ninjas.
+- 💡 Solved 400+ DSA problems across LeetCode, GeeksforGeeks, and Coding Ninjas.
 - 🤝 Interested in collaborating on impactful software engineering and AI projects.
 
 ---
